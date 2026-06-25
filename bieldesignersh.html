@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biel Designer | Soluções Visuais Premium</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #0b0c10;
+        }
+        .text-gradient {
+            background: linear-gradient(135deg, #a855f7 0%, #3b82f6 50%, #ec4899 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .bg-gradient-premium {
+            background: linear-gradient(135deg, #a855f7 0%, #3b82f6 100%);
+        }
+        .glass-card {
+            background: rgba(25, 27, 38, 0.6);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .glow-effect {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(130px);
+            opacity: 0.15;
+            pointer-events: none;
+            z-index: 0;
+        }
+    </style>
+</head>
+<body class="text-gray-200 overflow-x-hidden selection:bg-purple-500 selection:text-white">
+
+    <div class="glow-effect w-[500px] h-[500px] bg-purple-600 top-[-10%] left-[-10%]"></div>
+    <div class="glow-effect w-[600px] h-[600px] bg-blue-600 top-[40%] right-[-10%]"></div>
+    <div class="glow-effect w-[500px] h-[500px] bg-pink-600 bottom-[-10%] left-[10%]"></div>
+
+    <header class="sticky top-0 z-50 backdrop-blur-md bg-[#0b0c10]/75 border-b border-gray-800/60 transition-all">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center">
+            <div class="text-2xl font-extrabold tracking-tight">
+                <span class="text-gradient">BIEL</span><span class="text-white font-light text-xl ml-1 tracking-widest">DESIGNER</span>
+            </div>
+            <nav class="hidden md:flex items-center space-x-10 text-sm font-medium text-gray-400">
+                <a href="#inicio" class="hover:text-white transition-colors">Início</a>
+                <a href="#servicos" class="hover:text-white transition-colors">Serviços</a>
+                <a href="#planos" class="hover:text-white transition-colors">Planos & Preços</a>
+            </nav>
+            <div class="flex items-center">
+                <a href="https://wa.me/5567991792626?text=Olá%20Gabriel,%20acessei%20seu%20site%20e%20gostaria%20de%20solicitar%20um%20orçamento!" target="_blank" 
+                   class="hidden sm:inline-flex bg-white/5 hover:bg-white/10 text-white border border-gray-700 hover:border-gray-600 text-sm font-semibold px-5 py-2.5 rounded-full transition-all duration-300">
+                    Fazer Orçamento
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section id="inicio" class="relative pt-20 pb-28 px-6 max-w-7xl mx-auto z-10 flex flex-col justify-center items-center text-center min-h-[80vh]">
+        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-card border border-gray-800 text-xs font-semibold text-purple-400 mb-8 uppercase tracking-wider animate-pulse">
+            <span class="w-2 h-2 rounded-full bg-green-400 shadow-[0_0_10px_#4ade80]"></span>
+            <i class="fa-solid fa-laptop-house mr-1"></i> 100% Home Office / Atendimento Remoto
+        </div>
+        
+        <h1 class="text-4xl sm:text-6xl md:text-7xl font-extrabold text-white tracking-tight leading-[1.1] max-w-5xl">
+            Design que magnetiza olhares e <br>
+            <span class="text-gradient">multiplica as suas vendas</span>
+        </h1>
+        
+        <p class="mt-8 text-gray-400 text-lg md:text-xl max-w-3xl font-light leading-relaxed">
+            Me chamo <strong class="text-white font-semibold">Gabriel Barbosa Pereira</strong>. Sou especialista em construir marcas memoráveis, artes impactantes e experiências digitais completas para empresas que buscam o topo.
+        </p>
+        
+        <div class="mt-12 flex flex-col sm:flex-row justify-center items-center gap-5 w-full sm:w-auto">
+            <a href="https://wa.me/5567991792626?text=Olá%20Biel,%20gostaria%20de%20conversar%20sobre%20um%20projeto%20de%20Design!" target="_blank" 
+               class="w-full sm:w-auto bg-gradient-premium hover:opacity-95 text-white font-bold text-base px-8 py-4 rounded-xl transition-all duration-300 shadow-[0_10px_25px_-5px_rgba(168,85,247,0.4)] hover:scale-[1.02] flex items-center justify-center gap-3">
+                <i class="fa-brands fa-whatsapp text-xl"></i> Iniciar Projeto Agora
+            </a>
+            <a href="#planos" 
+               class="w-full sm:w-auto bg-gray-900/60 hover:bg-gray-800/80 text-gray-300 border border-gray-800 hover:border-gray-700 font-semibold text-base px-8 py-4 rounded-xl transition-all duration-300 flex items-center justify-center">
+                Ver Modelos de Trabalho
+            </a>
+        </div>
+    </section>
+
+    <section id="servicos" class="py-24 px-6 max-w-7xl mx-auto relative z-10 border-t border-gray-900">
+        <div class="flex flex-col items-center text-center mb-20">
+            <span class="text-xs font-bold tracking-widest text-blue-400 uppercase bg-blue-500/10 px-3 py-1 rounded-full border border-blue-500/20 mb-3">Soluções</span>
+            <h2 class="text-3xl md:text-5xl font-extrabold text-white tracking-tight">O que eu faço de melhor</h2>
+            <div class="w-16 h-1 bg-gradient-premium mt-4 rounded-full"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="glass-card border border-gray-800/60 p-8 rounded-2xl hover:border-purple-500/40 transition-all duration-300 group hover:-translate-y-2">
+                <div class="w-14 h-14 rounded-xl bg-purple-500/10 flex items-center justify-center text-purple-400 text-2xl mb-8 group-hover:bg-purple-500 group-hover:text-white transition-all duration-300">
+                    <i class="fa-solid fa-bezier-curve"></i>
+                </div>
+                <h3 class="text-xl font-bold text-white mb-4">Criação de Logotipos</h3>
+                <p class="text-gray-400 text-sm leading-relaxed font-light">
+                    Desenvolvimento de identidades visuais exclusivas, fortes e marcantes do zero. Criadas estrategicamente para conectar com seu público e transmitir o valor real do seu negócio.
+                </p>
+            </div>
+
+            <div class="glass-card border border-gray-800/60 p-8 rounded-2xl hover:border-blue-500/40 transition-all duration-300 group hover:-translate-y-2">
+                <div class="w-14 h-14 rounded-xl bg-blue-500/10 flex items-center justify-center text-blue-400 text-2xl mb-8 group-hover:bg-blue-500 group-hover:text-white transition-all duration-300">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                </div>
+                <h3 class="text-xl font-bold text-white mb-4">Edição Profissional de Fotos</h3>
+                <p class="text-gray-400 text-sm leading-relaxed font-light">
+                    Tratamento de imagem de alto padrão, manipulações complexas, remoção de fundos e criação de posts comerciais magnéticos que param o feed das redes sociais.
+                </p>
+            </div>
+
+            <div class="glass-card border border-gray-800/60 p-8 rounded-2xl hover:border-pink-500/40 transition-all duration-300 group hover:-translate-y-2">
+                <div class="w-14 h-14 rounded-xl bg-pink-500/10 flex items-center justify-center text-pink-400 text-2xl mb-8 group-hover:bg-pink-500 group-hover:text-white transition-all duration-300">
+                    <i class="fa-solid fa-code"></i>
+                </div>
+                <h3 class="text-xl font-bold text-white mb-4">Criação de Sites</h3>
+                <p class="text-gray-400 text-sm leading-relaxed font-light">
+                    Construção de Landing Pages de alta conversão e sites institucionais totalmente modernos, leves, responsivos e otimizados para transformar visitantes em clientes compradores.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="planos" class="py-24 px-6 max-w-7xl mx-auto relative z-10 border-t border-gray-900">
+        <div class="flex flex-col items-center text-center mb-20">
+            <span class="text-xs font-bold tracking-widest text-purple-400 uppercase bg-purple-500/10 px-3 py-1 rounded-full border border-purple-500/20 mb-3">Investimento</span>
+            <h2 class="text-3xl md:text-5xl font-extrabold text-white tracking-tight">Planos e Parcerias</h2>
+            <p class="text-gray-400 mt-4 max-w-xl font-light text-sm">Estruturas flexíveis de contratação para impulsionar a imagem do seu negócio de forma contínua.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
+            
+            <div class="glass-card border border-gray-800/60 rounded-3xl p-8 flex flex-col justify-between hover:border-gray-700 transition-all">
+                <div>
+                    <span class="text-xs font-bold text-gray-400 bg-gray-800/60 border border-gray-700 px-3 py-1 rounded-full uppercase tracking-wider">Demanda Única</span>
+                    <h3 class="text-2xl font-extrabold text-white mt-4">Projeto Avulso</h3>
+                    <p class="text-gray-400 text-sm mt-2 font-light">Ideal para necessidades específicas e entregas pontuais.</p>
+                    
+                    <div class="mt-8 py-4 border-t border-b border-gray-800/80">
+                        <span class="text-xs text-purple-400 font-semibold tracking-wider uppercase block">Preço</span>
+                        <div class="text-3xl font-black text-white mt-1">Variável</div>
+                        <span class="text-xs text-gray-500 font-light block mt-1">Depende da complexidade do projeto</span>
+                    </div>
+
+                    <ul class="mt-8 space-y-4 text-sm text-gray-300 font-light">
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-purple-400 text-xs"></i> Orçamento personalizado</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-purple-400 text-xs"></i> Entrega pontual focada em um objetivo</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-purple-400 text-xs"></i> Perfeito para logos ou sites avulsos</li>
+                    </ul>
+                </div>
+                
+                <a href="https://wa.me/5567991792626?text=Olá%20Biel,%20gostaria%20de%20fazer%20um%20orçamento%20para%20um%20Projeto%20Avulso!" target="_blank" 
+                   class="mt-12 w-full bg-gray-800 hover:bg-gray-700 text-white font-semibold py-4 rounded-xl text-center transition-all duration-300">
+                    Solicitar Orçamento
+                </a>
+            </div>
+
+            <div class="glass-card border-2 border-purple-500 rounded-3xl p-8 flex flex-col justify-between shadow-[0_20px_40px_-15px_rgba(168,85,247,0.15)] relative transform md:-translate-y-4 scale-105">
+                <div class="absolute -top-3.5 left-1/2 transform -translate-x-1/2 bg-gradient-premium text-white text-[10px] tracking-widest font-black uppercase px-4 py-1 rounded-full shadow-lg">
+                    Melhor Custo-Benefício
+                </div>
+                <div>
+                    <span class="text-xs font-bold text-purple-400 bg-purple-500/10 border border-purple-500/20 px-3 py-1 rounded-full uppercase tracking-wider">Apoio Recorrente</span>
+                    <h3 class="text-2xl font-extrabold text-white mt-4">Parceria Mensal</h3>
+                    <p class="text-gray-300 text-sm mt-2 font-light">Seu designer dedicado para alimentar e manter a marca forte todo mês.</p>
+                    
+                    <div class="mt-8 py-4 border-t border-b border-gray-800/80">
+                        <span class="text-xs text-purple-400 font-semibold tracking-wider uppercase block">Investimento</span>
+                        <div class="flex items-baseline mt-1">
+                            <span class="text-xl font-bold text-white">R$</span>
+                            <span class="text-4xl font-black text-white ml-1">340,00</span>
+                            <span class="text-gray-400 text-xs ml-1">/ mês</span>
+                        </div>
+                    </div>
+
+                    <ul class="mt-8 space-y-4 text-sm text-gray-200 font-light">
+                        <li class="flex items-start gap-3"><i class="fa-solid fa-circle-check text-purple-400 text-xs mt-1"></i> <strong>Trabalho o mês inteiro</strong> integrado com sua equipe</li>
+                        <li class="flex items-start gap-3"><i class="fa-solid fa-circle-check text-purple-400 text-xs mt-1"></i> Auxílio completo na criação de novas propagandas</li>
+                        <li class="flex items-start gap-3"><i class="fa-solid fa-circle-check text-purple-400 text-xs mt-1"></i> Suporte, mentorias e ajuda para novos designers</li>
+                        <li class="flex items-start gap-3"><i class="fa-solid fa-circle-check text-purple-400 text-xs mt-1"></i> Ajustes de identidade visual contínuos</li>
+                    </ul>
+                </div>
+                
+                <a href="https://wa.me/5567991792626?text=Olá%20Biel,%20quero%20contratar%20o%20plano%20de%20Parceria%20Mensal%20de%20R$340!" target="_blank" 
+                   class="mt-12 w-full bg-gradient-premium hover:opacity-90 text-white font-bold py-4 rounded-xl text-center shadow-md transition-all duration-300">
+                    Contratar Plano Mensal
+                </a>
+            </div>
+
+            <div class="glass-card border border-gray-800/60 rounded-3xl p-8 flex flex-col justify-between hover:border-gray-700 transition-all">
+                <div>
+                    <span class="text-xs font-bold text-pink-400 bg-pink-500/10 border border-pink-500/20 px-3 py-1 rounded-full uppercase tracking-wider">Parceria Premium</span>
+                    <h3 class="text-2xl font-extrabold text-white mt-4">Parceria Anual Premium</h3>
+                    <p class="text-gray-400 text-sm mt-2 font-light">Assessoria completa e estratégica de design com o melhor custo a longo prazo.</p>
+                    
+                    <div class="mt-8 py-4 border-t border-b border-gray-800/80">
+                        <span class="text-xs text-pink-400 font-semibold tracking-wider uppercase block">Investimento</span>
+                        <div class="flex items-baseline mt-1">
+                            <span class="text-xl font-bold text-white">R$</span>
+                            <span class="text-4xl font-black text-white ml-1">2.500,00</span>
+                            <span class="text-gray-400 text-xs ml-1">/ ano</span>
+                        </div>
+                        <span class="text-[10px] text-emerald-400 font-medium block mt-1"><i class="fa-solid fa-piggy-bank mr-1"></i> Economia gigante em relação ao mensal</span>
+                    </div>
+
+                    <ul class="mt-8 space-y-4 text-sm text-gray-300 font-light">
+                        <li class="flex items-start gap-3"><i class="fa-solid fa-circle-check text-pink-400 text-xs mt-1"></i> <strong>Trabalho de assessoria visual</strong> o ano inteiro</li>
+                        <li class="flex items-start gap-3"><i class="fa-solid fa-circle-check text-pink-400 text-xs mt-1"></i> Campanhas de divulgação e propagandas estratégicas</li>
+                        <li class="flex items-start gap-3"><i class="fa-solid fa-circle-check text-pink-400 text-xs mt-1"></i> <strong>Suporte consultivo focado em vendas</strong> e captação (dependendo do ramo)</li>
+                        <li class="flex items-start gap-3"><i class="fa-solid fa-circle-check text-pink-400 text-xs mt-1"></i> Prioridade máxima na fila de demandas</li>
+                    </ul>
+                </div>
+                
+                <a href="https://wa.me/5567991792626?text=Olá%20Biel,%20gostaria%20de%20fechar%20a%20Parceria%20Anual%20Premium%20de%20R$2500!" target="_blank" 
+                   class="mt-12 w-full bg-gray-800 hover:bg-gray-700 text-white font-semibold py-4 rounded-xl text-center transition-all duration-300">
+                    Garantir Contrato Anual
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="border-t border-gray-900 bg-[#07080a] py-12 px-6 relative z-10 text-xs md:text-sm text-gray-500">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-center md:text-left">
+                <p>&copy; 2026 Biel Designer. Todos os direitos reservados.</p>
+                <p class="mt-1 text-gray-600">Desenvolvido com foco em alta conversão e estética premium.</p>
+            </div>
+            <div class="text-center md:text-right">
+                <p>Criado por: <span class="text-gray-300 font-semibold">Gabriel Barbosa Pereira</span></p>
+                <p class="mt-1 text-purple-400/80 font-medium"><i class="fa-solid fa-envelope-open-text mr-1"></i> Campo Grande - MS (67) 99179-2626</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
